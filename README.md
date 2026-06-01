@@ -44,6 +44,21 @@ The objective is to examine how modern evaluation frameworks measure retrieval q
 
 ---
 
+## ⚠️ Important Note
+
+GitHub currently cannot render the Jupyter notebooks included in this repository due to notebook compatibility/rendering issues.
+
+For the best viewing experience, please use the PDF versions:
+
+- 📄 `RAG_Evaluation_MS_MARCO.pdf`
+- 📄 `RAG_Evaluation_LegalBench-RAG.pdf`
+
+The PDF files contain the complete notebooks, including code, outputs, figures, and evaluation results.
+
+The original `.ipynb` files are provided for reproducibility and source code access.
+
+--- 
+
 ## 🎯 Purpose of the Thesis
 
 Large Language Models (LLMs) have demonstrated impressive performance across a wide range of natural language processing tasks. However, their knowledge is limited by the data used during training and may become outdated or incomplete.
