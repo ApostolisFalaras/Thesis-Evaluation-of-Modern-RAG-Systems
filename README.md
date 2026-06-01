@@ -310,9 +310,9 @@ Both frameworks were examined as part of the thesis research and implementation 
 .
 ├── Falaras_Apostolos_Thesis_Report.pdf
 ├── RAG_Evaluation_MS_MARCO.ipynb
-├── RAG_Evaluation_MS_MARCO.pdf
+├── RAG_Evaluation_MS_MARCO.pdf  ← Recommended for viewing
 ├── RAG_Evaluation_LegalBench-RAG.ipynb
-└── RAG_Evaluation_LegalBench-RAG.pdf
+└── RAG_Evaluation_LegalBench-RAG.pdf  ← Recommended for viewing
 ```
 
 ---
