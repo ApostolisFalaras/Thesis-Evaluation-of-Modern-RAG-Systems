@@ -204,7 +204,11 @@ Generated answers are evaluated using multiple RAG evaluation frameworks.
 
 ## 📈 Evaluation Frameworks
 
-### 🔍 RAGChecker
+The thesis investigated several modern frameworks for evaluating Retrieval-Augmented Generation (RAG) systems. The literature review covered a broader set of tools, while the experimental evaluation focused on those that could be successfully integrated into the RAG pipeline.
+
+### 🔍 Frameworks Used in the Experiments
+
+#### RAGChecker
 
 RAGChecker provides a comprehensive evaluation of both retrieval and generation components.
 
@@ -220,9 +224,7 @@ Key metrics include:
 - Context Utilization
 - Noise Sensitivity
 
----
-
-### 📊 RAGAs
+#### 📊 RAGAs
 
 RAGAs evaluates RAG systems using LLM-based assessment techniques.
 
@@ -237,7 +239,9 @@ Key metrics include:
 
 ---
 
-### 🤖 ARES
+### 📚 Additional Frameworks Investigated
+
+#### 🤖 ARES
 
 ARES is an automated RAG evaluation framework that incorporates:
 
@@ -245,12 +249,11 @@ ARES is an automated RAG evaluation framework that incorporates:
 - Prediction-Powered Inference (PPI)
 - LLM-as-a-Judge methodologies
 
----
-
-### ⚙️ AutoRAG
+#### ⚙️ AutoRAG
 
 AutoRAG provides automated experimentation and optimization of RAG pipelines through systematic benchmarking and configuration evaluation.
 
+Both frameworks were examined as part of the thesis research and implementation study. However, they were not included in the final experimental evaluation pipeline due to integration and execution challenges encountered during experimentation.
 ---
 
 ## 🛠 Tools & Technologies
